@@ -1,0 +1,3 @@
+C:\Users\хозяин\Desktop\проекты С++\лабораторная 20\Project1\Project1\x64\Debug\Project1.vcxproj.AssemblyReference.cache
+C:\Users\хозяин\Desktop\проекты С++\лабораторная 20\Project1\Project1\x64\Debug\Project1.MyForm.resources
+C:\Users\хозяин\Desktop\проекты С++\лабораторная 20\Project1\Project1\x64\Debug\Project1.vcxproj.GenerateResource.cache
